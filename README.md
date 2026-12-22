@@ -7,4 +7,9 @@
 - 폐쇄망, 대량 장비 등 고객 환경에서 생긴 문제의 원인을 찾아 해결
 - 실제로 반영된 리뷰를 기준으로 AI 코드 리뷰 봇의 가이드를 세우고 모델 교체·최적화
 
-Vue.js · D3.js · PHP · Go · Python · Elasticsearch
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat&logo=d3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
